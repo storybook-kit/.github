@@ -1,7 +1,8 @@
 # Storybook Kit
 
-Tools for making picture books and photo books, from the paintings to the printed copy. Each one runs on your own
-computer, on your own files.
+Tools for making picture books and photo books, from the paintings to the printed copy, with a library app to read them
+in and worked examples. The tools run on your own computer, on your own files; the library keeps each family's books in
+its own Google Drive.
 
 | Repository | What it is |
 |---|---|
@@ -10,8 +11,9 @@ computer, on your own files.
 | [story-shelf](https://github.com/storybook-kit/story-shelf) | A family storybook library you can install: a warm bookshelf and a page-turning reader. Books stay in the owner's Google Drive; readers see only the books shared with them. |
 | [sample-books](https://github.com/storybook-kit/sample-books) | Three invented picture books made with the kit, as worked examples: cast sheets, manuscripts, lettering and art editions, read in the Story Shelf demo. |
 
-The tools are unofficial: none is affiliated with or endorsed by a printer or service it names.
+Everything here is unofficial: none of it is affiliated with or endorsed by a printer or service it names.
 
 ## License
 
-Each tool is licensed under the GNU Affero General Public License, version 3 only (AGPL-3.0-only); see its LICENSE.
+Each repository is licensed under the GNU Affero General Public License, version 3 only (AGPL-3.0-only); see its
+LICENSE.
