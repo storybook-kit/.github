@@ -18,7 +18,9 @@ done
 for url in $(grep -oE '(https?://|www\.)[^]) >"<]+' "$readme" | sort -u); do
   case "$url" in
     "$demo")
-      code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$url" || true)
+      # Retried, so only a lasting failure fails; a redirect is not followed,
+      # since it means the demo has moved.
+      code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 --retry 3 --retry-delay 5 --retry-all-errors "$url" || true)
       if [ "$code" != 200 ]; then
         echo "profile links the demo at $url, which answers ${code:-nothing}"
         status=1
