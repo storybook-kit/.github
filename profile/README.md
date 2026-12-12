@@ -1,7 +1,7 @@
 # Storybook Kit
 
 Tools for making picture books and photo books, from the paintings to the printed copy, with a library app to read them
-in and worked examples. The tools run on your own computer, on your own files; the library keeps each family's books in
+in. The tools run on your own computer, on your own files; the library keeps each family's books in
 its own Google Drive.
 
 | Repository | What it is |
